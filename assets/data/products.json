@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "nama": "Laptop",
+    "harga": 8000000,
+    "gambar": "assets/images/laptop.jpeg"
+  },
+  {
+    "id": 2,
+    "nama": "Mouse",
+    "harga": 150000,
+    "gambar": "assets/images/mouse.jpeg"
+  }
+]
